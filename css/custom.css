@@ -11,7 +11,7 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: url("/img/avatar.png") center/cover no-repeat;
+  background: url("/img/tx.jpg") center/cover no-repeat;
   border: 2px solid rgba(255, 255, 255, 0.85);
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
   flex-shrink: 0;
@@ -46,4 +46,23 @@
 #navbar .navbar-brand,
 #navbar .nav-link {
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* 关于页微信二维码展示块 */
+.about-wechat-box {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.about-wechat-box img {
+  width: 220px;
+  max-width: 75%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-wechat-box p {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--sec-text-color);
 }
