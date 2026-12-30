@@ -1003,7 +1003,7 @@ about:
   banner_img: /img/ground.jpeg
   banner_img_height: 60
   banner_mask_alpha: 0.45
-  avatar: /img/avatar.png
+  avatar: /img/tx.jpg
   name: "桂"
   intro: "斜方肌大成者;硬件小垃圾"
   # 更多图标可从 https://hexo.fluid-dev.com/docs/icon/ 查找，`class` 代表图标的 css class，添加 `qrcode` 后，图标不再是链接而是悬浮二维码
