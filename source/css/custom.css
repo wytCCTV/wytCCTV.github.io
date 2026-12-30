@@ -1,0 +1,42 @@
+/* 博客左上角圆框旋转头像 */
+#navbar .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#navbar .navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: url("/img/avatar.png") center/cover no-repeat;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+  animation: navbar-avatar-spin 10s linear infinite;
+  transition: box-shadow 0.3s ease;
+}
+
+/* 鼠标悬停时暂停旋转并微微发光；若希望一直不停旋转可删掉 animation-play-state 一行 */
+#navbar .navbar-brand:hover::before {
+  animation-play-state: paused;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.75);
+}
+
+@keyframes navbar-avatar-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 575px) {
+  #navbar .navbar-brand::before {
+    width: 30px;
+    height: 30px;
+  }
+}
